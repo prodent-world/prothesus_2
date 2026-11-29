@@ -1,0 +1,46 @@
+.layout-footer {
+    transition: margin-left $transitionDuration;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 1rem;
+    border-top: 1px solid var(--surface-border);
+}
+
+
+.p-tag.p-tag-zviti {
+    background: hsla(105, 89%, 29%, 1);
+
+    
+    background: -moz-linear-gradient(90deg,gb(140, 8, 103) 0%, hsla(57, 90%, 51%, 1) 50%, hsla(6, 95%, 50%, 1) 100%);
+    
+    background: -webkit-linear-gradient(90deg, hsla(57, 90%, 51%, 1) 50%, hsla(6, 95%, 50%, 1) 100%);
+    background: linear-gradient(90deg,  hsla(57, 90%, 51%, 1) 50%, hsla(6, 95%, 50%, 1) 100%);
+
+    color: #000000;
+}
+
+.p-tag.p-tag-horr {
+    // background-color: #f916d7;
+    background: hsla(333, 100%, 53%, 1);
+
+
+background: -moz-linear-gradient(90deg, hsla(333, 100%, 53%, 1) 0%, hsla(33, 94%, 57%, 1) 100%);
+
+background: -webkit-linear-gradient(90deg, hsla(333, 100%, 53%, 1) 0%, hsla(33, 94%, 57%, 1) 100%);
+background: linear-gradient(90deg, hsla(333, 100%, 53%, 1) 0%, hsla(33, 94%, 57%, 1) 100%);
+
+// filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#FF0F7B", endColorstr="#F89B29", GradientType=1 );
+//     color: #ffffff;
+}
+.p-tag.p-tag-pmma {
+    background: hsla(339, 100%, 55%, 1);
+
+    
+    background: -moz-linear-gradient(90deg, hsla(339, 100%, 55%, 1) 0%, hsla(197, 100%, 64%, 1) 100%);
+    
+    background: -webkit-linear-gradient(90deg, hsla(339, 100%, 55%, 1) 0%, hsla(197, 100%, 64%, 1) 100%);
+    background: linear-gradient(90deg, hsla(339, 100%, 55%, 1) 0%, hsla(197, 100%, 64%, 1) 100%);
+
+    color: #ffffff;
+}

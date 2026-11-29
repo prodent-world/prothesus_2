@@ -1,0 +1,31 @@
+name: test
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: true
+      matrix:
+        node-version: [16.x]
+    steps:
+      - uses: actions/checkout@v3
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v3
+        with:
+          node-version: ${{ matrix.node-version }}
+      - name: Install dependencies
+        run: |
+          sudo apt-get update && sudo apt-get install -y graphicsmagick libxss1
+          yarn install
+      - name: Run tests
+        run: |
+          yarn test:generate-images
+          yarn test:convert-pdfs 
+          yarn test:diff
+        env:
+          CI: true

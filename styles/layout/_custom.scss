@@ -1,0 +1,510 @@
+@property --rotate {
+    syntax: "<angle>";
+    initial-value: 132deg;
+    inherits: false;
+  }
+  
+//   :root {
+//     --glowing-card-height: 65vh;
+//     --glowing-card-width: calc(var(--glowing-card-height) / 1.5);
+//   }
+  
+  
+
+
+  
+  .glowing-card {
+    
+    border-radius: 6px;
+    
+    cursor: pointer;
+  }
+  
+  .glowing-card:hover {
+    color: rgb(88 199 250 / 100%);
+    transition: color 1s;
+  }
+  .glowing-card:hover:before, .glowing-card:hover:after {
+    animation: none;
+    opacity: 0;
+  }
+  
+  
+  .glowing-card::before {
+    content: "";
+    width: 104%;
+    height: 102%;
+    border-radius: 8px;
+    background-image: linear-gradient(
+      var(--rotate)
+      , #5ddcff, #3c67e3 43%, #4e00c2);
+      position: absolute;
+      z-index: -1;
+      top: -1%;
+      left: -2%;
+      animation: spin 2.5s linear infinite;
+  }
+  
+  .glowing-card::after {
+    position: absolute;
+    content: "";
+    top: 3;
+    left: 0;
+    right: 0;
+    z-index: -1;
+    height: 100%;
+    width: 100%;
+    margin: 0 auto;
+    transform: scale(0.8);
+    filter: blur(0);
+    background-image: linear-gradient(
+      var(--rotate)
+      , #5ddcff, #3c67e3 43%, #4e00c2);
+      opacity: 1;
+    transition: opacity .5s;
+    animation: spin 2.5s linear infinite;
+  }
+  
+  @keyframes spin {
+    0% {
+      --rotate: 0deg;
+    }
+    100% {
+      --rotate: 360deg;
+    }
+  }
+  
+  
+  .input,
+  .span,
+  .select {
+    display: inline-block;
+    width: 98%;
+    padding: 4px 12px 4px 0;
+    margin-bottom: 1px;
+    border: 1px dotted transparent;
+    transition:
+      background 0.1s ease-in-out,
+      border-color 0.2s ease-in-out;
+  }
+  
+  .input,
+  .select {
+    &:hover,
+    &:focus {
+      background: $color-yellow;
+    }
+  
+    &:focus {
+      border-color: $color-cyan;
+    }
+  
+    &.white {
+      &:hover,
+      &:focus {
+        color: inherit;
+      }
+    }
+  }
+
+  .invoice-wrapper {
+    position: relative;
+    background: #fff;
+    padding: 20px 35px;
+    box-shadow: 0 0 17px 0 rgba(16, 40, 73, 0.09);
+}
+
+.download-pdf {
+    position: fixed;
+    top: 100px;
+    margin-left: -110px;
+    width: 20px;
+    height: 20px;
+    transition: opacity 0.2s ease-in-out;
+    // z-index: 1200;
+
+    &.loading {
+        opacity: 0.3;
+    }
+
+    button {
+        border: none;
+    }
+
+    a,
+    label,
+    button {
+        display: block;
+        background-repeat: no-repeat;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+    .download-pdf__pdf {
+      width: 30px;
+      height: 30px;
+        background: url('/images/download.svg');
+        background-repeat: no-repeat;
+    }
+    .download-pdf__template_download {
+      background-repeat: no-repeat;
+        width: 20px;
+        height: 20px;
+        background: url('/images/template_download.svg');
+    }
+    .download-pdf__template_upload {
+      background-repeat: no-repeat;
+        width: 20px;
+        height: 20px;
+        background: url('/images/template_upload.svg');
+    }
+    input[type='file'] {
+        visibility: hidden;
+    }
+}
+
+.image {
+    position: relative;
+    display: inline-block;
+}
+
+.image__file {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+.image__upload {
+    cursor: pointer;
+    font-size: 12px;
+    color: $placeholder-color;
+    background-color: $color-gray;
+    border: 2px dashed $placeholder-color;
+    display: block;
+    width: 100px;
+    height: 20px;
+    padding: 0;
+    outline: none;
+    transition: height 0.2s, font-size 0.2s;
+
+    &:focus,
+    &:hover {
+        height: 100px;
+        font-size: 14px;
+    }
+}
+
+.image__img {
+    display: block;
+}
+
+.image__change {
+    cursor: pointer;
+    font-size: 14px;
+    color: $placeholder-color;
+    background-color: $color-gray;
+    border: 2px dashed $placeholder-color;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.2s;
+
+    &:hover,
+    &:focus {
+        opacity: 0.95;
+    }
+}
+
+.image__edit,
+.image__remove {
+    background: #999 no-repeat center center;
+    background-size: 10px 10px;
+    border: 0;
+    border-radius: 50%;
+    padding: 0;
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: -10px;
+    text-indent: -9999em;
+    opacity: 0;
+    transition: opacity 0.2s, background-color 0.2s;
+
+    &:hover,
+    &:focus {
+        background-color: #666;
+    }
+
+    .image:hover &,
+    .image:focus-within & {
+        opacity: 1;
+    }
+}
+
+.image__edit {
+    background-image: url('/images/resize.svg');
+    right: 20px;
+}
+
+.image__remove {
+    background-image: url('/images/remove.svg');
+    right: -10px;
+}
+
+.image__width-wrapper {
+    background-color: $color-white;
+    padding: 10px 20px 25px;
+    position: absolute;
+    width: 270px;
+    top: -70px;
+    left: 0;
+    border-radius: 4px;
+    box-shadow: 2px 1px 6px rgba(0, 0, 0, 0.15);
+}
+
+.row {
+  position: relative;
+  border-bottom: 1px solid $color-gray;
+}
+.row-top {
+  position: relative;
+  border-top: 1px solid $color-gray;
+}
+.row__remove {
+  display: flex;
+  padding: 0;
+  position: absolute;
+  top: 10px;
+  right: -20px;
+  opacity: 0;
+  transition: opacity 0.2s ease-in-out;
+
+  .row:hover &,
+  .row:focus-within & {
+    opacity: 1;
+  }
+}
+
+.right {
+  text-align: right;
+}
+
+.center {
+  text-align: center;
+}
+
+.text-small {
+  font-size: 11px;
+}
+
+.bold {
+  font-weight: 600;
+}
+
+.fs-20 {
+  font-size: 20px;
+}
+
+.fs-30 {
+  font-size: 30px;
+}
+
+.fs-45 {
+  font-size: 45px;
+}
+
+.upper {
+  text-transform: uppercase;
+}
+::placeholder {
+  color: $placeholder-color;
+  opacity: 1;
+}
+
+input,
+textarea,
+select {
+  font-family: Nunito, sans-serif;
+  font-size: 14px;
+  color: #555;
+  background: transparent;
+  border-radius: 3px;
+  outline: 0;
+}
+
+// select {
+//   outline: 0;
+// }
+
+// button {
+//   font-family: Nunito, sans-serif;
+//   font-size: 14px;
+//   border-radius: 3px;
+// }
+
+textarea {
+  resize: vertical;
+  background: transparent;
+}
+
+button.link {
+  display: flex;
+  align-items: center;
+  background: transparent;
+  border: 0;
+  color: $color-blue;
+
+  &:hover,
+  &:focus {
+    text-decoration: underline;
+  }
+
+  &:focus {
+    outline: 1px dotted $color-cyan;
+    opacity: 1;
+  }
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+
+.block {
+  display: block;
+}
+
+.flex {
+  display: flex;
+}
+
+.w-pdf-auto {
+  width: auto !important;
+}
+
+.w-pdf-100 {
+  width: 100% !important;
+}
+
+.w-pdf-50 {
+  width: 50%;
+}
+
+.w-pdf-55 {
+  width: 55%;
+}
+
+.w-pdf-45 {
+  width: 45%;
+}
+
+.w-pdf-60 {
+  width: 60%;
+}
+
+.w-pdf-40 {
+  width: 40%;
+}
+
+.w-pdf-48 {
+  width:48% ;
+}
+.w-pdf-33 {
+  width:33% ;
+}
+.w-pdf-17 {
+  width: 17%;
+}
+
+.w-pdf-18 {
+  width:18% ;
+}
+.w-pdf-10 {
+  width:10% ;
+}
+.w-pdf-13 {
+  width:13% ;
+}
+
+.w-pdf-20 {
+  width:20% ;
+}
+
+.w-pdf-22 {
+  width: 22% ;
+}
+.mt-40 {
+  margin-top: 40px;
+}
+
+.mt-30 {
+  margin-top: 30px;
+}
+
+.mt-20 {
+  margin-top: 20px;
+}
+
+.mt-10 {
+  margin-top: 10px;
+}
+
+.mb-5 {
+  margin-bottom: 5px;
+}
+
+.mr-10 {
+  margin-right: 10px;
+}
+
+.ml-30 {
+  margin-left: 30px;
+}
+
+.p-4-8 {
+  padding: 4px 8px;
+}
+
+.p-5 {
+  padding: 5px;
+}
+
+.pb-10 {
+  padding-bottom: 10px;
+}
+.dark {
+  color: $color-dark;
+}
+
+.white {
+  color: $color-white;
+}
+
+.bg-white {
+  background-color: $color-white;
+}
+
+.bg-dark {
+  background-color: $color-dark-2;
+}
+
+.bg-gray {
+  background-color: $color-gray;
+}
+
+.bg-red {
+  background-color: $color-red;
+}
+
+.bg-green {
+  background-color: $color-green;
+}

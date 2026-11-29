@@ -1,0 +1,3767 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "description": "",
+    "title": "standard public schema",
+    "version": "12.2.2 (db9da0b)"
+  },
+  "host": "clfksdrdwporqkvjweas.supabase.co:443",
+  "basePath": "/",
+  "schemes": [
+    "https"
+  ],
+  "consumes": [
+    "application/json",
+    "application/vnd.pgrst.object+json;nulls=stripped",
+    "application/vnd.pgrst.object+json",
+    "text/csv"
+  ],
+  "produces": [
+    "application/json",
+    "application/vnd.pgrst.object+json;nulls=stripped",
+    "application/vnd.pgrst.object+json",
+    "text/csv"
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "produces": [
+          "application/openapi+json",
+          "application/json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "summary": "OpenAPI description (this document)",
+        "tags": [
+          "Introspection"
+        ]
+      }
+    },
+    "/clinics": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.clinics.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics.created_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/clinics"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "summary": "Table des cliniques",
+        "tags": [
+          "clinics"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.clinics"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "summary": "Table des cliniques",
+        "tags": [
+          "clinics"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.clinics.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics.created_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Table des cliniques",
+        "tags": [
+          "clinics"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.clinics.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics.created_at"
+          },
+          {
+            "$ref": "#/parameters/body.clinics"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Table des cliniques",
+        "tags": [
+          "clinics"
+        ]
+      }
+    },
+    "/graph": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.graph.ngraph"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph.ndent"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph.image"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph.soin"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/graph"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "graph"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.graph"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "graph"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.graph.ngraph"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph.ndent"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph.image"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph.soin"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "graph"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.graph.ngraph"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph.ndent"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph.image"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph.soin"
+          },
+          {
+            "$ref": "#/parameters/body.graph"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "graph"
+        ]
+      }
+    },
+    "/laboratories": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.laboratories.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.laboratories.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.laboratories.created_at"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/laboratories"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "summary": "Table des laboratoires",
+        "tags": [
+          "laboratories"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.laboratories"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "summary": "Table des laboratoires",
+        "tags": [
+          "laboratories"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.laboratories.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.laboratories.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.laboratories.created_at"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Table des laboratoires",
+        "tags": [
+          "laboratories"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.laboratories.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.laboratories.name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.laboratories.created_at"
+          },
+          {
+            "$ref": "#/parameters/body.laboratories"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Table des laboratoires",
+        "tags": [
+          "laboratories"
+        ]
+      }
+    },
+    "/cases_acts": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.case_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.act"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.tooth_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.price"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.act_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.ngraph"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.details"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/cases_acts"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "cases_acts"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.cases_acts"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "cases_acts"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.case_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.act"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.tooth_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.price"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.act_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.ngraph"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.details"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "cases_acts"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.case_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.act"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.tooth_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.price"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.act_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.ngraph"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_acts.details"
+          },
+          {
+            "$ref": "#/parameters/body.cases_acts"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "cases_acts"
+        ]
+      }
+    },
+    "/gdrive_api": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.ACCESSTOKEN"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.ACCESSTOKENSECRET"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.AUTHENTICATIONTOKEN"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.AUTHENTICATIONTOKENSECRET"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.EXTRA_DATA"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.ACCESSTOKENREFRESH"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.CLIENTID"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.KEY"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.SECRET"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.CALLBACKURL"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/gdrive_api"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "gdrive_api"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.gdrive_api"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "gdrive_api"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.ACCESSTOKEN"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.ACCESSTOKENSECRET"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.AUTHENTICATIONTOKEN"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.AUTHENTICATIONTOKENSECRET"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.EXTRA_DATA"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.ACCESSTOKENREFRESH"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.CLIENTID"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.KEY"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.SECRET"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.CALLBACKURL"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "gdrive_api"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.ACCESSTOKEN"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.ACCESSTOKENSECRET"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.AUTHENTICATIONTOKEN"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.AUTHENTICATIONTOKENSECRET"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.EXTRA_DATA"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.ACCESSTOKENREFRESH"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.CLIENTID"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.KEY"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.SECRET"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.gdrive_api.CALLBACKURL"
+          },
+          {
+            "$ref": "#/parameters/body.gdrive_api"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "gdrive_api"
+        ]
+      }
+    },
+    "/users_profiles": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.clinic_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.laboratory_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.first_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.id"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/users_profiles"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "users_profiles"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.users_profiles"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "users_profiles"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.clinic_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.laboratory_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.first_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.id"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "users_profiles"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.clinic_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.laboratory_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.first_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.last_name"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_profiles.id"
+          },
+          {
+            "$ref": "#/parameters/body.users_profiles"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "users_profiles"
+        ]
+      }
+    },
+    "/cases_details": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.case_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.value"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.tooth_id"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/cases_details"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "summary": "Tables des détails de cas",
+        "tags": [
+          "cases_details"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.cases_details"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "summary": "Tables des détails de cas",
+        "tags": [
+          "cases_details"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.case_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.value"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.tooth_id"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Tables des détails de cas",
+        "tags": [
+          "cases_details"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.case_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.value"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_details.tooth_id"
+          },
+          {
+            "$ref": "#/parameters/body.cases_details"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Tables des détails de cas",
+        "tags": [
+          "cases_details"
+        ]
+      }
+    },
+    "/cases": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.clinic_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.delivery_request_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.laboratory_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.created_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.praticien_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.ndiag"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.first_name_patient"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.last_name_patient"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.payment_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.payment_price"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.payment_status"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/cases"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "summary": "Table des cas",
+        "tags": [
+          "cases"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.cases"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "summary": "Table des cas",
+        "tags": [
+          "cases"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.clinic_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.delivery_request_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.laboratory_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.created_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.praticien_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.ndiag"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.first_name_patient"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.last_name_patient"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.payment_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.payment_price"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.payment_status"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Table des cas",
+        "tags": [
+          "cases"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.clinic_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.delivery_request_date"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.status"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.laboratory_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.created_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.praticien_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.ndiag"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.first_name_patient"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.last_name_patient"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.payment_type"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.payment_price"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases.payment_status"
+          },
+          {
+            "$ref": "#/parameters/body.cases"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Table des cas",
+        "tags": [
+          "cases"
+        ]
+      }
+    },
+    "/graph_2": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.ngraph"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.tooth_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.image"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.act"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.act_id"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/graph_2"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "graph_2"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.graph_2"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "graph_2"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.ngraph"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.tooth_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.image"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.act"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.act_id"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "graph_2"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.ngraph"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.tooth_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.image"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.act"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.graph_2.act_id"
+          },
+          {
+            "$ref": "#/parameters/body.graph_2"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "graph_2"
+        ]
+      }
+    },
+    "/cases_comments": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.case_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.comment"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.user"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/cases_comments"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "summary": "Tables des commentaires des cas",
+        "tags": [
+          "cases_comments"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.cases_comments"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "summary": "Tables des commentaires des cas",
+        "tags": [
+          "cases_comments"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.case_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.comment"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.user"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Tables des commentaires des cas",
+        "tags": [
+          "cases_comments"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.case_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.comment"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.cases_comments.user"
+          },
+          {
+            "$ref": "#/parameters/body.cases_comments"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Tables des commentaires des cas",
+        "tags": [
+          "cases_comments"
+        ]
+      }
+    },
+    "/users_roles_permissions": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.subject"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.action"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/users_roles_permissions"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "summary": "Application permissions for each role.",
+        "tags": [
+          "users_roles_permissions"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.users_roles_permissions"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "summary": "Application permissions for each role.",
+        "tags": [
+          "users_roles_permissions"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.subject"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.action"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Application permissions for each role.",
+        "tags": [
+          "users_roles_permissions"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.role"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.subject"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles_permissions.action"
+          },
+          {
+            "$ref": "#/parameters/body.users_roles_permissions"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Application permissions for each role.",
+        "tags": [
+          "users_roles_permissions"
+        ]
+      }
+    },
+    "/clinics_labs": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.created_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.clinic_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.laboratory_id"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/clinics_labs"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "tags": [
+          "clinics_labs"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.clinics_labs"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "tags": [
+          "clinics_labs"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.created_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.clinic_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.laboratory_id"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "clinics_labs"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.created_at"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.created_by"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.clinic_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.clinics_labs.laboratory_id"
+          },
+          {
+            "$ref": "#/parameters/body.clinics_labs"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "tags": [
+          "clinics_labs"
+        ]
+      }
+    },
+    "/users_roles": {
+      "get": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users_roles.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles.role"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/order"
+          },
+          {
+            "$ref": "#/parameters/range"
+          },
+          {
+            "$ref": "#/parameters/rangeUnit"
+          },
+          {
+            "$ref": "#/parameters/offset"
+          },
+          {
+            "$ref": "#/parameters/limit"
+          },
+          {
+            "$ref": "#/parameters/preferCount"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "schema": {
+              "items": {
+                "$ref": "#/definitions/users_roles"
+              },
+              "type": "array"
+            }
+          },
+          "206": {
+            "description": "Partial Content"
+          }
+        },
+        "summary": "Application roles for each user.",
+        "tags": [
+          "users_roles"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/body.users_roles"
+          },
+          {
+            "$ref": "#/parameters/select"
+          },
+          {
+            "$ref": "#/parameters/preferPost"
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Created"
+          }
+        },
+        "summary": "Application roles for each user.",
+        "tags": [
+          "users_roles"
+        ]
+      },
+      "delete": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users_roles.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles.role"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Application roles for each user.",
+        "tags": [
+          "users_roles"
+        ]
+      },
+      "patch": {
+        "parameters": [
+          {
+            "$ref": "#/parameters/rowFilter.users_roles.id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles.user_id"
+          },
+          {
+            "$ref": "#/parameters/rowFilter.users_roles.role"
+          },
+          {
+            "$ref": "#/parameters/body.users_roles"
+          },
+          {
+            "$ref": "#/parameters/preferReturn"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "No Content"
+          }
+        },
+        "summary": "Application roles for each user.",
+        "tags": [
+          "users_roles"
+        ]
+      }
+    },
+    "/rpc/is_claims_admin": {
+      "get": {
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_claims_admin"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) is_claims_admin"
+        ]
+      }
+    },
+    "/rpc/set_claim": {
+      "get": {
+        "parameters": [
+          {
+            "format": "uuid",
+            "in": "query",
+            "name": "uid",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "format": "text",
+            "in": "query",
+            "name": "claim",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "format": "jsonb",
+            "in": "query",
+            "name": "value",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) set_claim"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "properties": {
+                "claim": {
+                  "format": "text",
+                  "type": "string"
+                },
+                "uid": {
+                  "format": "uuid",
+                  "type": "string"
+                },
+                "value": {
+                  "format": "jsonb"
+                }
+              },
+              "required": [
+                "uid",
+                "claim",
+                "value"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) set_claim"
+        ]
+      }
+    },
+    "/rpc/get_claim": {
+      "get": {
+        "parameters": [
+          {
+            "format": "uuid",
+            "in": "query",
+            "name": "uid",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "format": "text",
+            "in": "query",
+            "name": "claim",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) get_claim"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "properties": {
+                "claim": {
+                  "format": "text",
+                  "type": "string"
+                },
+                "uid": {
+                  "format": "uuid",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "uid",
+                "claim"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) get_claim"
+        ]
+      }
+    },
+    "/rpc/delete_claim": {
+      "get": {
+        "parameters": [
+          {
+            "format": "uuid",
+            "in": "query",
+            "name": "uid",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "format": "text",
+            "in": "query",
+            "name": "claim",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) delete_claim"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "properties": {
+                "claim": {
+                  "format": "text",
+                  "type": "string"
+                },
+                "uid": {
+                  "format": "uuid",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "uid",
+                "claim"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) delete_claim"
+        ]
+      }
+    },
+    "/rpc/get_my_claim": {
+      "get": {
+        "parameters": [
+          {
+            "format": "text",
+            "in": "query",
+            "name": "claim",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) get_my_claim"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "properties": {
+                "claim": {
+                  "format": "text",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "claim"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) get_my_claim"
+        ]
+      }
+    },
+    "/rpc/get_my_claims": {
+      "get": {
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) get_my_claims"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) get_my_claims"
+        ]
+      }
+    },
+    "/rpc/get_claims": {
+      "get": {
+        "parameters": [
+          {
+            "format": "uuid",
+            "in": "query",
+            "name": "uid",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) get_claims"
+        ]
+      },
+      "post": {
+        "parameters": [
+          {
+            "in": "body",
+            "name": "args",
+            "required": true,
+            "schema": {
+              "properties": {
+                "uid": {
+                  "format": "uuid",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "uid"
+              ],
+              "type": "object"
+            }
+          },
+          {
+            "$ref": "#/parameters/preferParams"
+          }
+        ],
+        "produces": [
+          "application/json",
+          "application/vnd.pgrst.object+json;nulls=stripped",
+          "application/vnd.pgrst.object+json"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "tags": [
+          "(rpc) get_claims"
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "clinics": {
+      "description": "Table des cliniques",
+      "required": [
+        "id",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "name": {
+          "format": "text",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "graph": {
+      "required": [
+        "ngraph",
+        "ndent"
+      ],
+      "properties": {
+        "ngraph": {
+          "format": "integer",
+          "type": "integer"
+        },
+        "ndent": {
+          "format": "integer",
+          "type": "integer"
+        },
+        "image": {
+          "format": "bytea",
+          "type": "string"
+        },
+        "soin": {
+          "format": "character varying",
+          "maxLength": 25,
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "laboratories": {
+      "description": "Table des laboratoires",
+      "required": [
+        "id",
+        "name"
+      ],
+      "properties": {
+        "id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "name": {
+          "format": "text",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "cases_acts": {
+      "required": [
+        "case_id",
+        "act",
+        "tooth_id",
+        "created_at",
+        "price",
+        "act_id"
+      ],
+      "properties": {
+        "case_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>\nThis is a Foreign Key to `cases.id`.<fk table='cases' column='id'/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "act": {
+          "format": "text",
+          "type": "string"
+        },
+        "tooth_id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "smallint",
+          "type": "integer"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "price": {
+          "format": "double precision",
+          "type": "number"
+        },
+        "act_id": {
+          "default": 0,
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "integer",
+          "type": "integer"
+        },
+        "ngraph": {
+          "format": "bigint",
+          "type": "integer"
+        },
+        "details": {
+          "format": "json"
+        }
+      },
+      "type": "object"
+    },
+    "gdrive_api": {
+      "required": [
+        "ACCESSTOKEN",
+        "ACCESSTOKENSECRET",
+        "AUTHENTICATIONTOKEN",
+        "AUTHENTICATIONTOKENSECRET",
+        "ACCESSTOKENREFRESH"
+      ],
+      "properties": {
+        "ACCESSTOKEN": {
+          "format": "text",
+          "type": "string"
+        },
+        "ACCESSTOKENSECRET": {
+          "format": "text",
+          "type": "string"
+        },
+        "AUTHENTICATIONTOKEN": {
+          "format": "text",
+          "type": "string"
+        },
+        "AUTHENTICATIONTOKENSECRET": {
+          "format": "text",
+          "type": "string"
+        },
+        "EXTRA_DATA": {
+          "format": "text",
+          "type": "string"
+        },
+        "ACCESSTOKENREFRESH": {
+          "format": "text",
+          "type": "string"
+        },
+        "CLIENTID": {
+          "format": "text",
+          "type": "string"
+        },
+        "KEY": {
+          "format": "text",
+          "type": "string"
+        },
+        "SECRET": {
+          "format": "text",
+          "type": "string"
+        },
+        "CALLBACKURL": {
+          "format": "text",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "users_profiles": {
+      "required": [
+        "type",
+        "id"
+      ],
+      "properties": {
+        "clinic_id": {
+          "description": "Note:\nThis is a Foreign Key to `clinics.id`.<fk table='clinics' column='id'/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "laboratory_id": {
+          "description": "Note:\nThis is a Foreign Key to `laboratories.id`.<fk table='laboratories' column='id'/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "type": {
+          "default": "Dentiste",
+          "enum": [
+            "Prothésiste",
+            "Dentiste"
+          ],
+          "format": "public.user_type_enum",
+          "type": "string"
+        },
+        "first_name": {
+          "format": "character varying",
+          "type": "string"
+        },
+        "last_name": {
+          "format": "character varying",
+          "type": "string"
+        },
+        "id": {
+          "default": "gen_random_uuid()",
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "uuid",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "cases_details": {
+      "description": "Tables des détails de cas",
+      "required": [
+        "id",
+        "case_id",
+        "type",
+        "created_at",
+        "tooth_id"
+      ],
+      "properties": {
+        "id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "case_id": {
+          "description": "Note:\nThis is a Foreign Key to `cases.id`.<fk table='cases' column='id'/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "type": {
+          "default": "Teinte",
+          "enum": [
+            "Teinte",
+            "Matière"
+          ],
+          "format": "public.case_detail_type_enum",
+          "type": "string"
+        },
+        "value": {
+          "format": "text",
+          "type": "string"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "tooth_id": {
+          "format": "text",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "cases": {
+      "description": "Table des cas",
+      "required": [
+        "id",
+        "clinic_id",
+        "delivery_request_date",
+        "status",
+        "laboratory_id",
+        "praticien_id"
+      ],
+      "properties": {
+        "id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "clinic_id": {
+          "description": "Note:\nThis is a Foreign Key to `clinics.id`.<fk table='clinics' column='id'/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "delivery_request_date": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "status": {
+          "default": "Nouveau",
+          "enum": [
+            "Nouveau",
+            "En cours",
+            "Terminé"
+          ],
+          "format": "public.case_state_enum",
+          "type": "string"
+        },
+        "laboratory_id": {
+          "description": "Note:\nThis is a Foreign Key to `laboratories.id`.<fk table='laboratories' column='id'/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "created_by": {
+          "default": "auth.uid()",
+          "format": "uuid",
+          "type": "string"
+        },
+        "praticien_id": {
+          "description": "Note:\nThis is a Foreign Key to `users_profiles.id`.<fk table='users_profiles' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "ndiag": {
+          "format": "smallint",
+          "type": "integer"
+        },
+        "first_name_patient": {
+          "format": "character varying",
+          "type": "string"
+        },
+        "last_name_patient": {
+          "format": "character varying",
+          "type": "string"
+        },
+        "payment_type": {
+          "default": "Espèces",
+          "enum": [
+            "Virement",
+            "Espèces"
+          ],
+          "format": "public.payment_type_enum",
+          "type": "string"
+        },
+        "payment_price": {
+          "format": "bigint",
+          "type": "integer"
+        },
+        "payment_status": {
+          "default": "A régler",
+          "enum": [
+            "Réglé",
+            "A régler"
+          ],
+          "format": "public.payment_state_enum",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "graph_2": {
+      "required": [
+        "ngraph",
+        "tooth_id"
+      ],
+      "properties": {
+        "ngraph": {
+          "format": "integer",
+          "type": "integer"
+        },
+        "tooth_id": {
+          "format": "integer",
+          "type": "integer"
+        },
+        "image": {
+          "format": "bytea",
+          "type": "string"
+        },
+        "act": {
+          "format": "character varying",
+          "maxLength": 25,
+          "type": "string"
+        },
+        "act_id": {
+          "format": "bigint",
+          "type": "integer"
+        }
+      },
+      "type": "object"
+    },
+    "cases_comments": {
+      "description": "Tables des commentaires des cas",
+      "required": [
+        "id",
+        "created_at",
+        "case_id",
+        "user"
+      ],
+      "properties": {
+        "id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "case_id": {
+          "description": "Note:\nThis is a Foreign Key to `cases.id`.<fk table='cases' column='id'/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "comment": {
+          "format": "text",
+          "type": "string"
+        },
+        "user": {
+          "default": "auth.uid()",
+          "description": "Note:\nThis is a Foreign Key to `users_profiles.id`.<fk table='users_profiles' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "users_roles_permissions": {
+      "description": "Application permissions for each role.",
+      "required": [
+        "id",
+        "role",
+        "subject",
+        "action"
+      ],
+      "properties": {
+        "id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "role": {
+          "enum": [
+            "dentiste",
+            "prothesiste",
+            "admin"
+          ],
+          "format": "public.app_role",
+          "type": "string"
+        },
+        "subject": {
+          "enum": [
+            "cases",
+            "comments",
+            "patients"
+          ],
+          "format": "public.app_module",
+          "type": "string"
+        },
+        "action": {
+          "enum": [
+            "delete",
+            "add",
+            "read",
+            "update"
+          ],
+          "format": "public.app_permission",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "clinics_labs": {
+      "required": [
+        "id",
+        "created_at",
+        "clinic_id",
+        "laboratory_id"
+      ],
+      "properties": {
+        "id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "created_at": {
+          "default": "now()",
+          "format": "timestamp with time zone",
+          "type": "string"
+        },
+        "created_by": {
+          "format": "text",
+          "type": "string"
+        },
+        "clinic_id": {
+          "description": "Note:\nThis is a Foreign Key to `clinics.id`.<fk table='clinics' column='id'/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "laboratory_id": {
+          "description": "Note:\nThis is a Foreign Key to `laboratories.id`.<fk table='laboratories' column='id'/>",
+          "format": "bigint",
+          "type": "integer"
+        }
+      },
+      "type": "object"
+    },
+    "users_roles": {
+      "description": "Application roles for each user.",
+      "required": [
+        "id",
+        "user_id",
+        "role"
+      ],
+      "properties": {
+        "id": {
+          "description": "Note:\nThis is a Primary Key.<pk/>",
+          "format": "bigint",
+          "type": "integer"
+        },
+        "user_id": {
+          "description": "Note:\nThis is a Foreign Key to `users_profiles.id`.<fk table='users_profiles' column='id'/>",
+          "format": "uuid",
+          "type": "string"
+        },
+        "role": {
+          "enum": [
+            "dentiste",
+            "prothesiste",
+            "admin"
+          ],
+          "format": "public.app_role",
+          "type": "string"
+        }
+      },
+      "type": "object"
+    }
+  },
+  "parameters": {
+    "preferParams": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "params=single-object"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "preferReturn": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "return=representation",
+        "return=minimal",
+        "return=none"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "preferCount": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "count=none"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "preferPost": {
+      "name": "Prefer",
+      "description": "Preference",
+      "required": false,
+      "enum": [
+        "return=representation",
+        "return=minimal",
+        "return=none",
+        "resolution=ignore-duplicates",
+        "resolution=merge-duplicates"
+      ],
+      "in": "header",
+      "type": "string"
+    },
+    "select": {
+      "name": "select",
+      "description": "Filtering Columns",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "on_conflict": {
+      "name": "on_conflict",
+      "description": "On Conflict",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "order": {
+      "name": "order",
+      "description": "Ordering",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "range": {
+      "name": "Range",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "header",
+      "type": "string"
+    },
+    "rangeUnit": {
+      "name": "Range-Unit",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "default": "items",
+      "in": "header",
+      "type": "string"
+    },
+    "offset": {
+      "name": "offset",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "limit": {
+      "name": "limit",
+      "description": "Limiting and Pagination",
+      "required": false,
+      "in": "query",
+      "type": "string"
+    },
+    "body.clinics": {
+      "name": "clinics",
+      "description": "clinics",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/clinics"
+      }
+    },
+    "rowFilter.clinics.id": {
+      "name": "id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clinics.name": {
+      "name": "name",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clinics.created_at": {
+      "name": "created_at",
+      "required": false,
+      "format": "timestamp with time zone",
+      "in": "query",
+      "type": "string"
+    },
+    "body.graph": {
+      "name": "graph",
+      "description": "graph",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/graph"
+      }
+    },
+    "rowFilter.graph.ngraph": {
+      "name": "ngraph",
+      "required": false,
+      "format": "integer",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.graph.ndent": {
+      "name": "ndent",
+      "required": false,
+      "format": "integer",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.graph.image": {
+      "name": "image",
+      "required": false,
+      "format": "bytea",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.graph.soin": {
+      "name": "soin",
+      "required": false,
+      "format": "character varying",
+      "in": "query",
+      "type": "string"
+    },
+    "body.laboratories": {
+      "name": "laboratories",
+      "description": "laboratories",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/laboratories"
+      }
+    },
+    "rowFilter.laboratories.id": {
+      "name": "id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.laboratories.name": {
+      "name": "name",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.laboratories.created_at": {
+      "name": "created_at",
+      "required": false,
+      "format": "timestamp with time zone",
+      "in": "query",
+      "type": "string"
+    },
+    "body.cases_acts": {
+      "name": "cases_acts",
+      "description": "cases_acts",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/cases_acts"
+      }
+    },
+    "rowFilter.cases_acts.case_id": {
+      "name": "case_id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_acts.act": {
+      "name": "act",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_acts.tooth_id": {
+      "name": "tooth_id",
+      "required": false,
+      "format": "smallint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_acts.created_at": {
+      "name": "created_at",
+      "required": false,
+      "format": "timestamp with time zone",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_acts.price": {
+      "name": "price",
+      "required": false,
+      "format": "double precision",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_acts.act_id": {
+      "name": "act_id",
+      "required": false,
+      "format": "integer",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_acts.ngraph": {
+      "name": "ngraph",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_acts.details": {
+      "name": "details",
+      "required": false,
+      "format": "json",
+      "in": "query",
+      "type": "string"
+    },
+    "body.gdrive_api": {
+      "name": "gdrive_api",
+      "description": "gdrive_api",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/gdrive_api"
+      }
+    },
+    "rowFilter.gdrive_api.ACCESSTOKEN": {
+      "name": "ACCESSTOKEN",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.gdrive_api.ACCESSTOKENSECRET": {
+      "name": "ACCESSTOKENSECRET",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.gdrive_api.AUTHENTICATIONTOKEN": {
+      "name": "AUTHENTICATIONTOKEN",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.gdrive_api.AUTHENTICATIONTOKENSECRET": {
+      "name": "AUTHENTICATIONTOKENSECRET",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.gdrive_api.EXTRA_DATA": {
+      "name": "EXTRA_DATA",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.gdrive_api.ACCESSTOKENREFRESH": {
+      "name": "ACCESSTOKENREFRESH",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.gdrive_api.CLIENTID": {
+      "name": "CLIENTID",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.gdrive_api.KEY": {
+      "name": "KEY",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.gdrive_api.SECRET": {
+      "name": "SECRET",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.gdrive_api.CALLBACKURL": {
+      "name": "CALLBACKURL",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "body.users_profiles": {
+      "name": "users_profiles",
+      "description": "users_profiles",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/users_profiles"
+      }
+    },
+    "rowFilter.users_profiles.clinic_id": {
+      "name": "clinic_id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users_profiles.laboratory_id": {
+      "name": "laboratory_id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users_profiles.type": {
+      "name": "type",
+      "required": false,
+      "format": "public.user_type_enum",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users_profiles.first_name": {
+      "name": "first_name",
+      "required": false,
+      "format": "character varying",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users_profiles.last_name": {
+      "name": "last_name",
+      "required": false,
+      "format": "character varying",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users_profiles.id": {
+      "name": "id",
+      "required": false,
+      "format": "uuid",
+      "in": "query",
+      "type": "string"
+    },
+    "body.cases_details": {
+      "name": "cases_details",
+      "description": "cases_details",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/cases_details"
+      }
+    },
+    "rowFilter.cases_details.id": {
+      "name": "id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_details.case_id": {
+      "name": "case_id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_details.type": {
+      "name": "type",
+      "required": false,
+      "format": "public.case_detail_type_enum",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_details.value": {
+      "name": "value",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_details.created_at": {
+      "name": "created_at",
+      "required": false,
+      "format": "timestamp with time zone",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_details.tooth_id": {
+      "name": "tooth_id",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "body.cases": {
+      "name": "cases",
+      "description": "cases",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/cases"
+      }
+    },
+    "rowFilter.cases.id": {
+      "name": "id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.clinic_id": {
+      "name": "clinic_id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.delivery_request_date": {
+      "name": "delivery_request_date",
+      "required": false,
+      "format": "timestamp with time zone",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.status": {
+      "name": "status",
+      "required": false,
+      "format": "public.case_state_enum",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.laboratory_id": {
+      "name": "laboratory_id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.created_at": {
+      "name": "created_at",
+      "required": false,
+      "format": "timestamp with time zone",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.created_by": {
+      "name": "created_by",
+      "required": false,
+      "format": "uuid",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.praticien_id": {
+      "name": "praticien_id",
+      "required": false,
+      "format": "uuid",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.ndiag": {
+      "name": "ndiag",
+      "required": false,
+      "format": "smallint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.first_name_patient": {
+      "name": "first_name_patient",
+      "required": false,
+      "format": "character varying",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.last_name_patient": {
+      "name": "last_name_patient",
+      "required": false,
+      "format": "character varying",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.payment_type": {
+      "name": "payment_type",
+      "required": false,
+      "format": "public.payment_type_enum",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.payment_price": {
+      "name": "payment_price",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases.payment_status": {
+      "name": "payment_status",
+      "required": false,
+      "format": "public.payment_state_enum",
+      "in": "query",
+      "type": "string"
+    },
+    "body.graph_2": {
+      "name": "graph_2",
+      "description": "graph_2",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/graph_2"
+      }
+    },
+    "rowFilter.graph_2.ngraph": {
+      "name": "ngraph",
+      "required": false,
+      "format": "integer",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.graph_2.tooth_id": {
+      "name": "tooth_id",
+      "required": false,
+      "format": "integer",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.graph_2.image": {
+      "name": "image",
+      "required": false,
+      "format": "bytea",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.graph_2.act": {
+      "name": "act",
+      "required": false,
+      "format": "character varying",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.graph_2.act_id": {
+      "name": "act_id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "body.cases_comments": {
+      "name": "cases_comments",
+      "description": "cases_comments",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/cases_comments"
+      }
+    },
+    "rowFilter.cases_comments.id": {
+      "name": "id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_comments.created_at": {
+      "name": "created_at",
+      "required": false,
+      "format": "timestamp with time zone",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_comments.case_id": {
+      "name": "case_id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_comments.comment": {
+      "name": "comment",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.cases_comments.user": {
+      "name": "user",
+      "required": false,
+      "format": "uuid",
+      "in": "query",
+      "type": "string"
+    },
+    "body.users_roles_permissions": {
+      "name": "users_roles_permissions",
+      "description": "users_roles_permissions",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/users_roles_permissions"
+      }
+    },
+    "rowFilter.users_roles_permissions.id": {
+      "name": "id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users_roles_permissions.role": {
+      "name": "role",
+      "required": false,
+      "format": "public.app_role",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users_roles_permissions.subject": {
+      "name": "subject",
+      "required": false,
+      "format": "public.app_module",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users_roles_permissions.action": {
+      "name": "action",
+      "required": false,
+      "format": "public.app_permission",
+      "in": "query",
+      "type": "string"
+    },
+    "body.clinics_labs": {
+      "name": "clinics_labs",
+      "description": "clinics_labs",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/clinics_labs"
+      }
+    },
+    "rowFilter.clinics_labs.id": {
+      "name": "id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clinics_labs.created_at": {
+      "name": "created_at",
+      "required": false,
+      "format": "timestamp with time zone",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clinics_labs.created_by": {
+      "name": "created_by",
+      "required": false,
+      "format": "text",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clinics_labs.clinic_id": {
+      "name": "clinic_id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.clinics_labs.laboratory_id": {
+      "name": "laboratory_id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "body.users_roles": {
+      "name": "users_roles",
+      "description": "users_roles",
+      "required": false,
+      "in": "body",
+      "schema": {
+        "$ref": "#/definitions/users_roles"
+      }
+    },
+    "rowFilter.users_roles.id": {
+      "name": "id",
+      "required": false,
+      "format": "bigint",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users_roles.user_id": {
+      "name": "user_id",
+      "required": false,
+      "format": "uuid",
+      "in": "query",
+      "type": "string"
+    },
+    "rowFilter.users_roles.role": {
+      "name": "role",
+      "required": false,
+      "format": "public.app_role",
+      "in": "query",
+      "type": "string"
+    }
+  },
+  "externalDocs": {
+    "description": "PostgREST Documentation",
+    "url": "https://postgrest.org/en/v12/api.html"
+  }
+}

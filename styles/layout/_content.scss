@@ -1,0 +1,255 @@
+.layout-main-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: space-between;
+    padding: 6rem 2rem 2rem 4rem;
+    transition: margin-left $transitionDuration;
+}
+
+.layout-main {
+    flex: 1 1 auto;
+}
+.glowing-circle {
+    width: 100px;
+    height: 100px;
+    border-radius:50%;
+    background-color: #fff;
+    -webkit-animation: glowing 1s ease-in-out infinite alternate;
+    -moz-animation: glowing 1s ease-in-out infinite alternate;
+    animation: glowing 1s ease-in-out infinite alternate;
+  }
+  @-webkit-keyframes glowing {
+    from {
+      box-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #f0f, 0 0 40px #0ff, 0 0 50px #e60073, 0 0 60px #e60073, 0 0 70px #e60073;
+    }
+    to {
+      box-shadow: 0 0 20px #fff, 0 0 30px #ff4da6, 0 0 40px #ff4da6, 0 0 50px #ff4da6, 0 0 60px #ff4da6, 0 0 70px #ff4da6, 0 0 80px #ff4da6;
+    }
+  }
+  
+    .static-top-menu{
+        display: none;
+    }
+
+.p-sidebar-custom-header{
+    box-shadow: 0px 3px 5px rgba(0, 0, 0, 0.02), 0px 0px 2px rgba(0, 0, 0, 0.05), 0px 1px 4px var(--primary-color) !important;
+}
+// .odonto > .p-submenu-list{
+//     height: 50vh !important;
+//     overflow-y: scroll !important;
+//     width: 20vw !important;
+// }
+.cs-search > svg{
+    color : var(--text-color)  !important;
+
+}
+.cs-search__input {
+    background-color:  unset  !important;
+    color : var(--text-color)  !important;
+}
+.cs-search__input::placeholder {
+    color : var(--text-color)  !important;
+}
+.cs-search {
+    background-color: hsl(from var(--primary-color) h s l / 0.3) !important;
+    color : var(--text-color)  !important;
+}
+.cs-chat-container{
+    background-color: var(--surface-ground) !important;
+    color : var(--text-color)  !important;
+}
+.cs-message-list{
+    background-color: var(--surface-ground) !important;
+    color : var(--text-color)  !important;
+}
+.cs-typing-indicator{
+    background-color: var(--surface-ground) !important;
+
+}
+.ps__rail-y:hover>.ps__thumb-y, .ps__rail-y:focus>.ps__thumb-y, .ps__rail-y.ps--clicking .ps__thumb-y{
+    background-color : var(--highlight-text-color) !important;
+}
+.ps__thumb-y{
+    background-color : var(--highlight-text-color) !important;
+
+}
+.cs-typing-indicator__text {
+    color : var(--highlight-text-color) !important;
+}
+.cs-typing-indicator__dot{
+    background-color : var(--highlight-text-color) !important;
+}
+.cs-message__sender-name{
+    display: block !important;
+}
+.cs-message__sent-time{
+    display: block !important;
+}
+.cs-sidebar--left {
+    background-color: var(--surface-ground) !important;
+}
+.cs-message--incoming .cs-message__content {
+    background-color:  hsl(from var(--primary-color) h s l / 0.3) !important;
+    color:  var(--text-color) !important;
+}
+.cs-message--outgoing .cs-message__content {
+    background-color: hsl(from var(--primary-color) h s l / 0.7) !important;
+    color:  var(--text-color)  !important;
+}
+.cs-conversation{
+    background-color: var(--surface-ground) !important;
+        color : var(--text-color)  !important;
+        border-bottom: 1px solid var(--primary-color) !important;
+    
+
+}
+.cs-conversation.cs-conversation--active {
+
+    background-color:  hsl(from var(--primary-color) h s l / 0.3) !important;
+}
+.cs-message-input__content-editor {
+
+    background-color:  unset !important;
+    color: var(--text-color)  !important;
+}
+.cs-message-input__content-editor::placeholder {
+
+    color: var(--text-color)  !important;
+}
+.cs-message-input__content-editor-wrapper {
+
+    background-color:  hsl(from var(--primary-color) h s l / 0.3) !important;
+}
+.cs-message-input__content-editor-container{
+    background-color:  unset !important;
+
+}
+.cs-message-input{
+    background-color: var(--surface-ground) !important;
+}
+
+.cs-conversation-header__content .cs-conversation-header__user-name{
+    background-color:  transparent !important;
+ 
+}
+.cs-conversation-header{
+    background-color:  hsl(from var(--primary-color) h s l / 0.3) !important;
+    
+        color : var(--text-color)  !important;
+    
+    
+}
+.cs-button--attachment {
+    color: hsl(from var(--primary-color) h s l / 0.7) !important;
+    background-color: transparent;
+}
+
+// .cs-search__input{
+
+//     background-color:  hsl(from var(--primary-color) h s l / 0.3) !important;
+// }
+// .cs-search {
+
+//     background-color:  hsl(from var(--primary-color) h s l / 0.3) !important;
+// }
+.cs-conversation-header, .cs-conversation-header__user-name, .cs-conversation-header__info, .cs-conversation__name,.cs-conversation__info,.cs-conversation-list,.cs-conversation{
+    // background-color: transparent !important;
+    color: var(--text-color) !important;
+
+}
+.cs-conversation:hover {
+    background-color: var(--primary-color) !important;
+}
+.tooth_selected{
+    // -webkit-filter: drop-shadow(2px 2px 0 orange)
+    // drop-shadow(-2px 2px 0 orange)
+    // drop-shadow(2px -2px 0 orange)
+    // drop-shadow(-2px -2px 0 orange);
+
+    // filter: drop-shadow(2px 2px 0 orange)
+    // drop-shadow(-2px 2px 0 orange)
+    // drop-shadow(2px -2px 0 orange)
+    // drop-shadow(-2px -2px 0 orange);
+    filter: invert(140%) brightness(160%);
+}
+// .tooth-stroke img:focus{
+//     -webkit-filter: drop-shadow(2px 2px 0 var(--primary-color))
+//     drop-shadow(-2px 2px 0 var(--primary-color))
+//     drop-shadow(2px -2px 0 var(--primary-color))
+//     drop-shadow(-2px -2px 0 var(--primary-color));
+
+//     filter: drop-shadow(2px 2px 0 var(--primary-color))
+//     drop-shadow(-2px 2px 0 var(--primary-color))
+//     drop-shadow(2px -2px 0 var(--primary-color))
+//     drop-shadow(-2px -2px 0 var(--primary-color));
+  
+// }
+// .tooth-stroke img:focus + span {
+//     visibility: visible !important;
+//     color: var(--primary-color);
+// }
+// .tooth-stroke  span:has(+ img:focus)  {
+//     visibility: visible !important;
+//     color: var(--primary-color);
+// }
+.tooth-stroke img:hover {
+    -webkit-filter: drop-shadow(2px 2px 0 var(--primary-color))
+    drop-shadow(-2px 2px 0 var(--primary-color))
+    drop-shadow(2px -2px 0 var(--primary-color))
+    drop-shadow(-2px -2px 0 var(--primary-color));
+
+    filter: drop-shadow(2px 2px 0 var(--primary-color))
+    drop-shadow(-2px 2px 0 var(--primary-color))
+    drop-shadow(2px -2px 0 var(--primary-color))
+    drop-shadow(-2px -2px 0 var(--primary-color));
+    
+}
+
+.tooth-stroke img:hover + span {
+    visibility: visible !important;
+    color: var(--primary-color);
+}
+.tooth-stroke  span:has(+ img:hover)  {
+    visibility: visible !important;
+    color: var(--primary-color);
+}
+
+@media print {
+    .p-datatable .p-datatable-thead > tr > th {
+        background: white !important;
+        color: #000;
+        background: white !important;
+    }
+
+    .p-datatable-striped .p-datatable-tbody > tr.p-row-odd {
+        background-color: white !important;
+        color: #000;
+        background: rgb(235, 235, 235) !important;
+    }
+    .p-datatable .p-datatable-tbody > tr > td {
+        background: white !important;
+        color: #000;
+        background: white !important;
+    }
+.p-datatable-wrapper {
+    background: white !important;
+    overflow: auto !important;
+     max-height: 100% !important;
+    //  .p-datatable-table > .p-datatable-thead, .p-datatable.p-datatable-scrollable > .p-datatable-wrapper > .p-datatable-table > .p-datatable-tfoot, .p-datatable.p-datatable-scrollable > .p-datatable-wrapper > .p-virtualscroller > .p-datatable-table > .p-datatable-thead, .p-datatable.p-datatable-scrollable > .p-datatable-wrapper > .p-virtualscroller > .p-datatable-table > .p-datatable-tfoot {
+    //     background-color: white !important;
+    //     color: #000;
+    // }
+  
+     table tr th:nth-child(7), table tr td:nth-child(7){
+        display:none;// It will hide the first column of the table
+       }
+
+    }
+    #print-header{
+        display: block !important;
+        color:#000;
+       }
+       #print-div{
+        background: white !important;       }
+  }

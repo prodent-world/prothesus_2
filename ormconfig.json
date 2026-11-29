@@ -1,0 +1,12 @@
+{
+  "type": "postgres",
+  "logging": false,
+  "entities": ["database/entities/**/*.ts"],
+  "migrations": ["database/migrations/**/*.ts"],
+  "subscribers": ["database/subscribers/**/*.ts"],
+  "cli": {
+    "entitiesDir": "database/entities",
+    "migrationsDir": "database/migrations",
+    "subscribersDir": "database/subscribers"
+  }
+}
